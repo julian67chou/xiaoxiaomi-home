@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="小小咪">
+  <rect width="64" height="64" rx="18" fill="#fff8f5"/>
+  <circle cx="32" cy="34" r="18" fill="#f08a84"/>
+  <path d="M18 36c8 13 23 14 32 2-5 16-24 22-36 7z" fill="#cf5c63" opacity=".45"/>
+  <path d="M22 22C18 12 12 10 8 9" stroke="#cf5c63" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M42 22c4-10 10-12 14-13" stroke="#cf5c63" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="25" cy="31" r="3" fill="#432827"/>
+  <circle cx="39" cy="31" r="3" fill="#432827"/>
+  <path d="M27 41c3 3 7 3 10 0" stroke="#432827" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M48 45l8 7" stroke="#f6c76c" stroke-width="4" stroke-linecap="round"/>
+</svg>

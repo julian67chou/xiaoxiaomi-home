@@ -1,0 +1,18 @@
+{
+  "name": "xiaoxiaomi-home",
+  "version": "0.1.0",
+  "private": true,
+  "description": "小小咪的公開小屋 — a homeward public page for Xiaoxiaomi.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node scripts/serve.js",
+    "check": "node scripts/check.js"
+  },
+  "keywords": [
+    "xiaoxiaomi",
+    "homeward",
+    "ai-agent",
+    "shrimp-girl"
+  ],
+  "license": "UNLICENSED"
+}
