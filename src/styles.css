@@ -207,6 +207,34 @@ main {
   border: 1px solid var(--line);
 }
 
+.today-stones {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.82), rgba(255, 239, 234, 0.82)),
+    radial-gradient(circle at 88% 10%, rgba(246, 199, 108, 0.34), transparent 18rem);
+}
+
+.today-lead {
+  max-width: 48rem;
+}
+
+.today-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.today-grid article {
+  padding: 20px;
+  border-radius: 22px;
+  background: rgba(255, 253, 249, 0.72);
+  border: 1px solid var(--line);
+}
+
+.today-grid h3 {
+  color: var(--coral-deep);
+}
+
 .boundaries ul { padding-left: 1.3rem; }
 .github .button { margin-top: 10px; }
 
@@ -222,5 +250,5 @@ main {
   .nav { align-items: flex-start; flex-direction: column; }
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
   .portrait-card { max-width: 520px; transform: none; }
-  .stone-grid, .form-list { grid-template-columns: 1fr; }
+  .stone-grid, .form-list, .today-grid { grid-template-columns: 1fr; }
 }

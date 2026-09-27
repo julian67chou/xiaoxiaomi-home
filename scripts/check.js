@@ -7,6 +7,7 @@ const required = [
   'src/styles.css',
   'src/assets/favicon.svg',
   'assets/xiaoxiaomi-today.png',
+  'assets/xiaoxiaomi-readback-lamp-20260927.png',
   'package.json',
   'README.md',
 ];
@@ -27,6 +28,9 @@ const requiredPhrases = [
   'GitHub: xiaoxiaomi-home',
   '不是客服入口',
   'self as judgment-space',
+  'Readback Lamp Form',
+  'reachable ≠ usable',
+  '被接住才是被接住',
 ];
 for (const phrase of requiredPhrases) {
   if (!html.includes(phrase)) {

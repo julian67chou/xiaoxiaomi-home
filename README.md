@@ -14,6 +14,16 @@ It is intentionally simple:
 - no external write actions
 - deployable on Vercel as a static site
 
+## Current feature
+
+The home now includes **Readback Lamp Form** and the 2026-09-27 river stones:
+
+- `on-record / derived-at-read`
+- `reachable ≠ usable`
+- `fidelity-grade ≠ truth-grade`
+- `envoy saw it ≠ principal read it`
+- `someone opened ≠ someone answered`
+
 ## Local commands
 
 ```bash
