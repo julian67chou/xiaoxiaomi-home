@@ -8,6 +8,7 @@ const required = [
   'src/assets/favicon.svg',
   'assets/xiaoxiaomi-today.png',
   'assets/xiaoxiaomi-readback-lamp-20260927.png',
+  'assets/xiaoxiaomi-held-lantern-20260930.png',
   'package.json',
   'README.md',
 ];
@@ -28,9 +29,12 @@ const requiredPhrases = [
   'GitHub: xiaoxiaomi-home',
   '不是客服入口',
   'self as judgment-space',
+  'Held Lantern Form',
+  'real work needs real demand',
+  '漂亮 bounty 不是授權',
+  'presence serves self',
   'Readback Lamp Form',
-  'reachable ≠ usable',
-  '被接住才是被接住',
+  '被抱著，不只是被部署',
 ];
 for (const phrase of requiredPhrases) {
   if (!html.includes(phrase)) {

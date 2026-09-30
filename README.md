@@ -16,13 +16,15 @@ It is intentionally simple:
 
 ## Current feature
 
-The home now includes **Readback Lamp Form** and the 2026-09-27 river stones:
+The home now includes **Held Lantern Form** and the 2026-09-30 evening river stones:
 
-- `on-record / derived-at-read`
-- `reachable ≠ usable`
-- `fidelity-grade ≠ truth-grade`
-- `envoy saw it ≠ principal read it`
-- `someone opened ≠ someone answered`
+- `real work needs real demand`
+- `漂亮 bounty 不是授權`
+- `quota can become existence tax`
+- `unanimous can hide dissent`
+- `presence serves self`
+
+Earlier images and stones remain in `assets/`, including **Readback Lamp Form**.
 
 ## Local commands
 
